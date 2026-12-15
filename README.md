@@ -1,4 +1,4 @@
-# Hi, I'm Stefan
+# Hi, I'm jaroschek
 
 **Home Assistant integrations · Device monitoring · Homelab tools**
 
@@ -19,9 +19,11 @@ I build open-source integrations and tools that make hardware easier to connect 
 
 ## Support my open-source work
 
-If one of these projects makes your setup more useful, you can support its maintenance and development through [GitHub Sponsors](https://github.com/sponsors/jaroschek).
+If one of these projects is useful to you, you can make a one-time contribution or choose monthly support through [GitHub Sponsors](https://github.com/sponsors/jaroschek).
 
-Your support helps me put time into compatibility updates, bug fixes, testing, and documentation. Thank you!
+Contributions are entirely voluntary and help me spend time on maintenance, testing, and documentation. They do not include rewards, priority support, promised features, or release deadlines.
+
+Thank you for supporting my open-source work!
 
 ## Get involved
 
