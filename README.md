@@ -1,4 +1,4 @@
-# Hi, I'm jaroschek
+# Hi, I'm Stefan
 
 **Home Assistant integrations · Device monitoring · Homelab tools**
 
